@@ -26,6 +26,9 @@ import {
   Send,
 } from "lucide-react";
 import { z } from "zod";
+import { addDoc, serverTimestamp } from "firebase/firestore";
+import toast, { Toaster } from "react-hot-toast";
+import { contactCollection } from "@/utils/firebaseConfig";
 
 const contactSchema = z.object({
   name: z
@@ -93,17 +96,37 @@ export default function ContactPage() {
     setErrors({});
 
     try {
+      // Validate form data
       const validatedData = contactSchema.parse(formData);
-      console.log("Form submitted:", validatedData);
 
-      // Here you would normally send the data to your backend
-      // await fetch('/api/contact', { method: 'POST', body: JSON.stringify(validatedData) });
+      // Save to Firebase Firestore
+      await addDoc(contactCollection, {
+        ...validatedData,
+        createdAt: serverTimestamp(),
+        status: "new", // Optional: for tracking message status
+      });
 
+      // Show success toast
+      toast.success("Message sent successfully! We'll get back to you soon.", {
+        duration: 5000,
+        position: "top-center",
+        icon: "✅",
+        style: {
+          background: "#10b981",
+          color: "#fff",
+          fontWeight: "600",
+        },
+      });
+
+      // Reset form and show success state
       setSubmitted(true);
       setFormData({ name: "", email: "", company: "", phone: "", message: "" });
+
+      // Hide success message after 5 seconds
       setTimeout(() => setSubmitted(false), 5000);
     } catch (error) {
       if (error instanceof z.ZodError) {
+        // Validation errors
         const newErrors: Partial<Record<keyof ContactFormData, string>> = {};
         error.issues.forEach((issue) => {
           if (issue.path[0]) {
@@ -111,6 +134,25 @@ export default function ContactPage() {
           }
         });
         setErrors(newErrors);
+
+        toast.error("Please fix the errors in the form", {
+          duration: 4000,
+          position: "top-center",
+          icon: "❌",
+        });
+      } else {
+        // Firebase or network errors
+        console.error("Error submitting form:", error);
+        toast.error("Failed to send message. Please try again later.", {
+          duration: 5000,
+          position: "top-center",
+          icon: "❌",
+          style: {
+            background: "#ef4444",
+            color: "#fff",
+            fontWeight: "600",
+          },
+        });
       }
     } finally {
       setIsLoading(false);
@@ -143,6 +185,9 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 via-blue-50/30 to-cyan-50/30">
+      {/* Toast Container */}
+      <Toaster />
+
       <Header />
 
       {/* Hero Section */}

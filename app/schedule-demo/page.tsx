@@ -18,6 +18,9 @@ import { CheckCircle2, AlertCircle, Calendar } from "lucide-react";
 import { z } from "zod";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { addDoc, serverTimestamp } from "firebase/firestore";
+import toast, { Toaster } from "react-hot-toast";
+import { demoCollection } from "@/utils/firebaseConfig";
 
 const demoSchema = z.object({
   name: z
@@ -106,12 +109,32 @@ export default function ScheduleDemoPage() {
     setErrors({});
 
     try {
+      // Validate form data
       const validatedData = demoSchema.parse(formData);
-      console.log("Demo scheduled:", validatedData);
 
-      // Here you would normally send the data to your backend
-      // await fetch('/api/schedule-demo', { method: 'POST', body: JSON.stringify(validatedData) });
+      // Save to Firebase Firestore
+      await addDoc(demoCollection, {
+        ...validatedData,
+        createdAt: serverTimestamp(),
+        status: "pending", // Status for tracking: pending, confirmed, completed, cancelled
+      });
 
+      // Show success toast
+      toast.success(
+        "Demo scheduled successfully! Check your email for confirmation.",
+        {
+          duration: 5000,
+          position: "top-center",
+          icon: "🎉",
+          style: {
+            background: "#10b981",
+            color: "#fff",
+            fontWeight: "600",
+          },
+        }
+      );
+
+      // Reset form and show success state
       setSubmitted(true);
       setFormData({
         name: "",
@@ -122,9 +145,12 @@ export default function ScheduleDemoPage() {
         date: "",
         time: "",
       });
+
+      // Hide success message after 5 seconds
       setTimeout(() => setSubmitted(false), 5000);
     } catch (error) {
       if (error instanceof z.ZodError) {
+        // Validation errors
         const newErrors: Partial<Record<keyof DemoFormData, string>> = {};
         error.issues.forEach((issue) => {
           if (issue.path[0]) {
@@ -132,6 +158,25 @@ export default function ScheduleDemoPage() {
           }
         });
         setErrors(newErrors);
+
+        toast.error("Please fix the errors in the form", {
+          duration: 4000,
+          position: "top-center",
+          icon: "❌",
+        });
+      } else {
+        // Firebase or network errors
+        console.error("Error scheduling demo:", error);
+        toast.error("Failed to schedule demo. Please try again later.", {
+          duration: 5000,
+          position: "top-center",
+          icon: "❌",
+          style: {
+            background: "#ef4444",
+            color: "#fff",
+            fontWeight: "600",
+          },
+        });
       }
     } finally {
       setIsLoading(false);
@@ -148,6 +193,9 @@ export default function ScheduleDemoPage() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 via-blue-50/30 to-cyan-50/30">
+      {/* Toast Container */}
+      <Toaster />
+
       <Header />
       {/* Hero Section */}
       <section className="relative overflow-hidden py-12 md:py-16">
