@@ -5,6 +5,8 @@ import { useState } from "react";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import Image from "next/image";
+import { ThemeToggle } from "@/components/theme-toggle";
+
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
@@ -24,7 +26,7 @@ export default function Header() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+    <header className="sticky top-0 z-50 bg-white dark:bg-[#0a0a0a] border-b border-gray-200 dark:border-gray-800 shadow-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -38,22 +40,23 @@ export default function Header() {
             />
             <span className="font-bold text-xl">
               <span className="text-[#66c6e0]">Kloud</span>
-              <span className="text-gray-900">wizards</span>
+              <span className="text-gray-900 dark:text-white">wizards</span>
             </span>
           </Link>
+
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center gap-8">
             <div className="relative group">
-              <button className="text-gray-700 hover:text-[#2a93cb] font-medium transition-colors flex items-center gap-1">
+              <button className="text-gray-700 dark:text-gray-300 hover:text-[#2a93cb] dark:hover:text-[#66c6e0] font-medium transition-colors flex items-center gap-1">
                 Products
                 <ChevronDown className="w-4 h-4" />
               </button>
-              <div className="absolute left-0 mt-0 w-48 bg-white border border-gray-200 rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2">
+              <div className="absolute left-0 mt-0 w-48 bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-gray-700 rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2">
                 {products.map((product) => (
                   <Link
                     key={product.href}
                     href={product.href}
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-[#2a93cb]"
+                    className="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-blue-50 dark:hover:bg-gray-800 hover:text-[#2a93cb] dark:hover:text-[#66c6e0]"
                   >
                     {product.name}
                   </Link>
@@ -62,16 +65,16 @@ export default function Header() {
             </div>
 
             <div className="relative group">
-              <button className="text-gray-700 hover:text-[#2a93cb] font-medium transition-colors flex items-center gap-1">
+              <button className="text-gray-700 dark:text-gray-300 hover:text-[#2a93cb] dark:hover:text-[#66c6e0] font-medium transition-colors flex items-center gap-1">
                 Solutions
                 <ChevronDown className="w-4 h-4" />
               </button>
-              <div className="absolute left-0 mt-0 w-48 bg-white border border-gray-200 rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2">
+              <div className="absolute left-0 mt-0 w-48 bg-white dark:bg-[#1a1a1a] border border-gray-200 dark:border-gray-700 rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2">
                 {solutions.map((solution) => (
                   <Link
                     key={solution.href}
                     href={solution.href}
-                    className="block px-4 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-[#2a93cb]"
+                    className="block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-blue-50 dark:hover:bg-gray-800 hover:text-[#2a93cb] dark:hover:text-[#66c6e0]"
                   >
                     {solution.name}
                   </Link>
@@ -81,32 +84,40 @@ export default function Header() {
 
             <Link
               href="/contact"
-              className="text-gray-700 hover:text-[#2a93cb] font-medium transition-colors"
+              className="text-gray-700 dark:text-gray-300 hover:text-[#2a93cb] dark:hover:text-[#66c6e0] font-medium transition-colors"
             >
               Contact Us
             </Link>
           </nav>
 
           <div className="hidden md:flex items-center gap-3">
+            <ThemeToggle />
             <Link href="/contact">
-              <Button className="bg-[#2a93cb] hover:bg-[#2a93cb]/90 text-white">
+              <Button className="bg-[#2a93cb] hover:bg-[#2a93cb]/90 text-white dark:bg-[#66c6e0] dark:hover:bg-[#66c6e0]/90 dark:text-gray-900">
                 Contact Us
               </Button>
             </Link>
           </div>
 
           {/* Mobile Menu Button */}
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            className="lg:hidden p-2 text-gray-700 hover:text-[#2a93cb]"
-          >
-            {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+          <div className="lg:hidden flex items-center gap-2">
+            <ThemeToggle />
+            <button
+              onClick={() => setIsOpen(!isOpen)}
+              className="p-2 text-gray-700 dark:text-gray-300 hover:text-[#2a93cb] dark:hover:text-[#66c6e0]"
+            >
+              {isOpen ? (
+                <X className="w-6 h-6" />
+              ) : (
+                <Menu className="w-6 h-6" />
+              )}
+            </button>
+          </div>
         </div>
 
         {/* Mobile Navigation */}
         {isOpen && (
-          <div className="lg:hidden pb-4 border-t border-gray-200">
+          <div className="lg:hidden pb-4 border-t border-gray-200 dark:border-gray-800">
             <div className="py-2">
               <button
                 onClick={() =>
@@ -114,13 +125,12 @@ export default function Header() {
                     openDropdown === "products" ? null : "products"
                   )
                 }
-                className="w-full text-left px-4 py-2 font-semibold text-gray-900 flex items-center justify-between hover:bg-blue-50"
+                className="w-full text-left px-4 py-2 font-semibold text-gray-900 dark:text-gray-100 flex items-center justify-between hover:bg-blue-50 dark:hover:bg-gray-800"
               >
                 Products
                 <ChevronDown
-                  className={`w-4 h-4 transition-transform ${
-                    openDropdown === "products" ? "rotate-180" : ""
-                  }`}
+                  className={`w-4 h-4 transition-transform ${openDropdown === "products" ? "rotate-180" : ""
+                    }`}
                 />
               </button>
               {openDropdown === "products" && (
@@ -129,7 +139,7 @@ export default function Header() {
                     <Link
                       key={product.href}
                       href={product.href}
-                      className="block px-6 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-[#2a93cb]"
+                      className="block px-6 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-blue-50 dark:hover:bg-gray-800 hover:text-[#2a93cb] dark:hover:text-[#66c6e0]"
                       onClick={() => setIsOpen(false)}
                     >
                       {product.name}
@@ -138,6 +148,7 @@ export default function Header() {
                 </>
               )}
             </div>
+
             <div className="py-2">
               <button
                 onClick={() =>
@@ -145,13 +156,12 @@ export default function Header() {
                     openDropdown === "solutions" ? null : "solutions"
                   )
                 }
-                className="w-full text-left px-4 py-2 font-semibold text-gray-900 flex items-center justify-between hover:bg-blue-50"
+                className="w-full text-left px-4 py-2 font-semibold text-gray-900 dark:text-gray-100 flex items-center justify-between hover:bg-blue-50 dark:hover:bg-gray-800"
               >
                 Solutions
                 <ChevronDown
-                  className={`w-4 h-4 transition-transform ${
-                    openDropdown === "solutions" ? "rotate-180" : ""
-                  }`}
+                  className={`w-4 h-4 transition-transform ${openDropdown === "solutions" ? "rotate-180" : ""
+                    }`}
                 />
               </button>
               {openDropdown === "solutions" && (
@@ -160,7 +170,7 @@ export default function Header() {
                     <Link
                       key={solution.href}
                       href={solution.href}
-                      className="block px-6 py-2 text-sm text-gray-700 hover:bg-blue-50 hover:text-[#2a93cb]"
+                      className="block px-6 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-blue-50 dark:hover:bg-gray-800 hover:text-[#2a93cb] dark:hover:text-[#66c6e0]"
                       onClick={() => setIsOpen(false)}
                     >
                       {solution.name}
@@ -169,20 +179,22 @@ export default function Header() {
                 </>
               )}
             </div>
+
             <Link
               href="/contact"
-              className="block px-4 py-2 text-gray-700 hover:text-[#2a93cb] font-medium"
+              className="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:text-[#2a93cb] dark:hover:text-[#66c6e0] font-medium"
               onClick={() => setIsOpen(false)}
             >
               Contact Us
             </Link>
+
             <div className="px-4 py-3 flex gap-2">
               <Link
                 href="/contact"
                 className="flex-1"
                 onClick={() => setIsOpen(false)}
               >
-                <Button className="w-full bg-[#2a93cb] hover:bg-[#2a93cb]/90 text-white">
+                <Button className="w-full bg-[#2a93cb] hover:bg-[#2a93cb]/90 text-white dark:bg-[#66c6e0] dark:hover:bg-[#66c6e0]/90 dark:text-gray-900">
                   Contact Us
                 </Button>
               </Link>
