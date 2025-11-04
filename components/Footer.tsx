@@ -98,7 +98,7 @@ export default function Footer() {
                   href="mailto:team@ainextstar.com"
                   className="hover:text-blue-400 transition-colors"
                 >
-                  team@ainextstar.com
+                  bods@kloudwizards.com
                 </a>
               </li>
               <li className="flex items-start gap-2">
@@ -109,7 +109,7 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   className="hover:text-blue-400 transition-colors"
                 >
-                  www.ainextstar.com
+                  www.kloudwizards.com
                 </a>
               </li>
             </ul>
