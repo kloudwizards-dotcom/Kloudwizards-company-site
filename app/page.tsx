@@ -160,9 +160,70 @@ export default function Home() {
       {/* Hero Section */}
       <section
         id="home"
-        className="relative overflow-hidden bg-white dark:bg-[#0a0a0a] py-14 md:py-16"
+        className="relative overflow-hidden bg-white dark:bg-[#0a0a0a] py-20 md:py-28"
       >
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-50/30 to-cyan-50/20 dark:from-blue-950/10 dark:to-cyan-950/5"></div>
+        <style>{`
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+    
+    @keyframes slideInRight {
+      from {
+        opacity: 0;
+        transform: translateX(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+    
+    @keyframes bounce-slow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .hero-badge { animation: fadeInDown 0.8s ease-out; }
+    .hero-title { animation: slideInLeft 0.8s ease-out 0.1s forwards; opacity: 0; }
+    .hero-desc { animation: slideInLeft 0.8s ease-out 0.2s forwards; opacity: 0; }
+    .hero-buttons { animation: fadeInUp 0.8s ease-out 0.3s forwards; opacity: 0; }
+    .hero-image { animation: slideInRight 0.8s ease-out 0.2s forwards; opacity: 0; }
+    .bouncing-icon { animation: bounce-slow 3s ease-in-out infinite; }
+  `}</style>
+
+        {/* Background gradient */}
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-50/40 via-white to-cyan-50/30 dark:from-blue-950/20 dark:via-[#0a0a0a] dark:to-cyan-950/10"></div>
+
+        {/* Animated background dots */}
         <div className="absolute inset-0 opacity-[0.02] dark:opacity-[0.05]">
           <div
             className="absolute inset-0"
@@ -173,39 +234,42 @@ export default function Home() {
           ></div>
         </div>
 
+        {/* Animated gradient orbs */}
+        <div className="absolute top-0 -right-40 w-80 h-80 bg-gradient-to-br from-[#2a93cb]/20 to-[#66c6e0]/10 rounded-full blur-3xl opacity-60"></div>
+        <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-gradient-to-tr from-[#66c6e0]/20 to-[#2a93cb]/10 rounded-full blur-3xl opacity-40"></div>
+
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-10 items-center">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+
+            {/* LEFT SIDE */}
             <div>
-              <div className="inline-flex items-center gap-2 bg-gradient-to-r from-[#2a93cb]/10 to-[#66c6e0]/10 dark:from-[#2a93cb]/20 dark:to-[#66c6e0]/20 border border-[#66c6e0]/20 dark:border-[#66c6e0]/30 text-[#2a93cb] dark:text-[#66c6e0] px-4 py-2 rounded-full text-sm font-medium mb-6">
+              <div className="hero-badge inline-flex items-center gap-2 bg-gradient-to-r from-[#2a93cb]/10 to-[#66c6e0]/10 dark:from-[#2a93cb]/20 dark:to-[#66c6e0]/20 border border-[#66c6e0]/20 dark:border-[#66c6e0]/30 text-[#2a93cb] dark:text-[#66c6e0] px-4 py-2 rounded-full text-sm font-medium mb-6">
                 <Sparkles className="w-4 h-4" />
                 AI-Powered Cloud Excellence
               </div>
 
-              <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-5 leading-tight text-gray-900 dark:text-white">
-                Transform Your Business with{" "}
+              <h1 className="hero-title text-5xl sm:text-6xl md:text-7xl font-bold mb-6 leading-tight text-gray-900 dark:text-white">
+                Transform Your{" "}
                 <span className="bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] bg-clip-text text-transparent">
-                  AI-Powered Cloud
-                </span>{" "}
-                Solutions
+                  Business
+                </span>
               </h1>
 
-              <p className="text-base sm:text-lg text-gray-600 dark:text-gray-400 mb-7 leading-relaxed">
-                We deliver world-class Cloud Solutions across Google Cloud (GCP)
-                and Microsoft Azure helping you migrate, modernize, and scale
-                with confidence.
+              <p className="hero-desc text-lg sm:text-xl text-gray-600 dark:text-gray-400 mb-8 leading-relaxed max-w-lg">
+                World-class Cloud Solutions across GCP & Azure. Migrate, modernize, and scale with confidence.
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-4 justify-center sm:justify-start">
+              <div className="hero-buttons flex flex-col sm:flex-row gap-4">
                 <Link href="/contact">
-                  <Button className="bg-[#2a93cb] hover:bg-[#2a93cb]/90 text-white dark:bg-[#66c6e0] dark:hover:bg-[#66c6e0]/90 dark:text-gray-900 px-7 py-5 text-sm font-semibold w-full sm:w-auto">
-                    Contact Us
-                    <ArrowRight className="w-4 h-4 ml-2" />
+                  <Button className="bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] hover:from-[#2a93cb]/90 hover:to-[#66c6e0]/90 text-white px-8 py-6 text-base font-semibold rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                    Get Started
+                    <ArrowRight className="w-5 h-5 ml-2" />
                   </Button>
                 </Link>
                 <Link href="#products">
                   <Button
                     variant="outline"
-                    className="border-2 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 px-7 py-5 text-sm font-semibold hover:bg-gray-50 dark:hover:bg-gray-800 w-full sm:w-auto bg-transparent dark:bg-transparent"
+                    className="border-2 border-gray-300 dark:border-gray-600 text-gray-900 dark:text-white hover:bg-gray-50 dark:hover:bg-white/5 px-8 py-6 text-base font-semibold rounded-lg transition-all duration-300"
                   >
                     Explore Products
                   </Button>
@@ -213,17 +277,50 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="hidden lg:flex justify-center items-center">
-              <div className="relative w-full max-w-md">
-                <div className="absolute inset-0 bg-gradient-to-br from-[#2a93cb]/20 to-[#66c6e0]/20 dark:from-[#2a93cb]/30 dark:to-[#66c6e0]/30 rounded-3xl blur-3xl"></div>
-                <div className="relative bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-950/30 dark:to-cyan-950/30 rounded-2xl p-12 flex items-center justify-center">
-                  <Cloud className="w-40 h-40 text-[#2a93cb]/30 dark:text-[#66c6e0]/40" />
+            {/* RIGHT SIDE - VISUAL */}
+            <div className="hero-image hidden lg:flex justify-center items-center">
+              <div className="relative w-full max-w-md h-96">
+                {/* Animated background glow */}
+                <div className="absolute inset-0 bg-gradient-to-br from-[#2a93cb]/30 to-[#66c6e0]/20 rounded-3xl blur-2xl"></div>
+
+                {/* Main card */}
+                <div className="relative bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-950/40 dark:to-cyan-950/30 rounded-3xl p-8 border-2 border-blue-100/50 dark:border-blue-800/30 backdrop-blur-xl shadow-2xl h-full flex flex-col items-center justify-center gap-8">
+
+                  {/* Cloud icon */}
+                  <div className="relative">
+                    <div className="absolute inset-0 bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] rounded-full blur-2xl opacity-40"></div>
+                    <div className="relative w-28 h-28 bg-gradient-to-br from-[#2a93cb] to-[#66c6e0] rounded-full flex items-center justify-center shadow-lg bouncing-icon">
+                      <Cloud className="w-14 h-14 text-white" />
+                    </div>
+                  </div>
+
+                  {/* Feature cards */}
+                  <div className="w-full space-y-3">
+                    {[
+                      { label: "Multi-Cloud", delay: "0.4s" },
+                      { label: "AI & GenAI", delay: "0.5s" },
+                      { label: "Enterprise Ready", delay: "0.6s" },
+                    ].map((feature, idx) => (
+                      <div
+                        key={idx}
+                        className="flex items-center gap-3 px-4 py-3 bg-white/60 dark:bg-white/10 backdrop-blur-sm rounded-xl border border-white/30 dark:border-white/20 hover:bg-white/80 dark:hover:bg-white/20 transition-all duration-300"
+                        style={{
+                          animation: `fadeInUp 0.8s ease-out ${feature.delay} forwards`,
+                          opacity: 0,
+                        }}
+                      >
+                        <div className="w-2 h-2 bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] rounded-full"></div>
+                        <span className="text-sm font-semibold text-gray-900 dark:text-white">{feature.label}</span>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </section>
+
 
       {/* Stats Section */}
       <section className="py-14 bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] dark:from-[#1a5f7d] dark:to-[#3a8fa3] relative overflow-hidden">
@@ -294,7 +391,7 @@ export default function Home() {
               return (
                 <Card
                   key={idx}
-                  className="border-2 border-gray-200 dark:border-gray-700 hover:border-[#2a93cb] dark:hover:border-[#66c6e0] transition-all duration-300 hover:shadow-lg bg-white dark:bg-[#1a1a1a]"
+                  className="overflow-hidden border-2 border-gray-200 dark:border-gray-700 hover:border-[#2a93cb] dark:hover:border-[#66c6e0] transition-all duration-300 hover:shadow-lg bg-white dark:bg-[#1a1a1a]"
                 >
                   <CardHeader>
                     <div className="w-12 h-12 bg-gradient-to-br from-[#2a93cb]/10 to-[#66c6e0]/10 dark:from-[#2a93cb]/20 dark:to-[#66c6e0]/20 rounded-lg flex items-center justify-center mb-4">
@@ -368,7 +465,10 @@ export default function Home() {
                       {item.description}
                     </p>
 
-                    <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] rounded-b-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    {/* Bottom Hover Line - Centered and Rounded */}
+                    <div className="absolute bottom-0.5 left-1/2 -translate-x-1/2 w-[97%] h-1 overflow-hidden rounded-full">
+                      <div className="h-full bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
                   </div>
                 </div>
               );
@@ -376,6 +476,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+
 
       {/* Products Section */}
       <section
@@ -505,12 +606,14 @@ export default function Home() {
                   key={idx}
                   className="group relative border-2 border-gray-200 dark:border-gray-700 hover:border-[#2a93cb] dark:hover:border-[#66c6e0] rounded-xl p-6 text-center transition-all duration-300 bg-white dark:bg-[#1a1a1a] hover:shadow-lg"
                 >
+                  {/* Floating Icon */}
                   <div className="absolute -top-6 left-1/2 -translate-x-1/2">
                     <div className="w-12 h-12 bg-gradient-to-br from-[#2a93cb] to-[#66c6e0] rounded-xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                       <Icon className="w-6 h-6 text-white" />
                     </div>
                   </div>
 
+                  {/* Stats */}
                   <div className="mt-8">
                     <div className="text-4xl sm:text-5xl font-bold text-[#2a93cb] dark:text-[#66c6e0] mb-3">
                       {metric.stat}
@@ -520,7 +623,11 @@ export default function Home() {
                     </p>
                   </div>
 
-                  <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] rounded-b-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                  {/* Bottom Hover Bar — now with rounded ends */}
+                  <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[97%] h-1 overflow-hidden rounded-full">
+                    <div className="h-full bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                  </div>
+
                 </div>
               );
             })}
