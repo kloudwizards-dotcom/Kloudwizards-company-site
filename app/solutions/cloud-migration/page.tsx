@@ -138,8 +138,8 @@ export default function CloudMigrationPage() {
               </h1>
 
               <p className="text-lg sm:text-xl text-gray-600 dark:text-gray-400 mb-10 leading-relaxed max-w-2xl">
-                Enterprise-grade cloud migration services for GCP, Azure, and AWS.
-                Proven methodologies, expert guidance, and zero downtime
+                Enterprise-grade cloud migration services for GCP, Azure, and
+                AWS. Proven methodologies, expert guidance, and zero downtime
                 guaranteed.
               </p>
 
@@ -158,24 +158,30 @@ export default function CloudMigrationPage() {
               <div className="relative w-full max-w-md">
                 <div className="absolute inset-0 bg-gradient-to-br from-[#2a93cb]/10 to-[#66c6e0]/10 dark:from-[#2a93cb]/20 dark:to-[#66c6e0]/20 rounded-3xl blur-3xl"></div>
 
-                <div className="relative bg-white dark:bg-gradient-to-br dark:from-gray-900/90 dark:to-gray-800/95 rounded-2xl p-8 border-2 border-gray-200 dark:border-gray-700/50 shadow-xl dark:shadow-none">
-                  <div className="space-y-4">
+                <div className="relative bg-white dark:bg-gradient-to-br dark:from-gray-900/90 dark:to-gray-800/95 rounded-2xl p-7 border-2 border-gray-200 dark:border-gray-700/50 shadow-xl dark:shadow-none">
+                  <div className="space-y-1">
                     {/* On-Premise */}
                     <div className="bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-slate-700 dark:to-slate-600 rounded-xl p-4 border border-[#2a93cb]/20 dark:border-[#66c6e0]/40 flex items-center gap-3 hover:shadow-md transition-all">
                       <div className="w-10 h-10 bg-gradient-to-br from-[#2a93cb] to-[#66c6e0] rounded-lg flex items-center justify-center shadow-sm">
                         <Server className="w-5 h-5 text-white" />
                       </div>
                       <div>
-                        <div className="text-sm font-bold text-gray-900 dark:text-white">On-Premise</div>
-                        <div className="text-xs text-gray-600 dark:text-gray-300">Legacy systems</div>
+                        <div className="text-sm font-bold text-gray-900 dark:text-white">
+                          On-Premise
+                        </div>
+                        <div className="text-xs text-gray-600 dark:text-gray-300">
+                          Legacy systems
+                        </div>
                       </div>
                     </div>
 
                     {/* Arrow Down */}
-                    <div className="flex justify-center py-2">
+                    <div className="flex justify-center py-1">
                       <div className="flex flex-col items-center gap-1">
                         <ArrowRight className="w-5 h-5 text-[#2a93cb] dark:text-[#66c6e0] transform rotate-90" />
-                        <span className="text-xs font-semibold text-[#2a93cb] dark:text-[#66c6e0]">Migrate</span>
+                        <span className="text-xs font-semibold text-[#2a93cb] dark:text-[#66c6e0]">
+                          Migrate
+                        </span>
                       </div>
                     </div>
 
@@ -185,16 +191,22 @@ export default function CloudMigrationPage() {
                         <GitBranch className="w-5 h-5 text-white" />
                       </div>
                       <div>
-                        <div className="text-sm font-bold text-gray-900 dark:text-white">Assessment</div>
-                        <div className="text-xs text-gray-600 dark:text-gray-300">Analyze & plan</div>
+                        <div className="text-sm font-bold text-gray-900 dark:text-white">
+                          Assessment
+                        </div>
+                        <div className="text-xs text-gray-600 dark:text-gray-300">
+                          Analyze & plan
+                        </div>
                       </div>
                     </div>
 
                     {/* Arrow Down */}
-                    <div className="flex justify-center py-2">
+                    <div className="flex justify-center py-1">
                       <div className="flex flex-col items-center gap-1">
                         <ArrowRight className="w-5 h-5 text-[#2a93cb] dark:text-[#66c6e0] transform rotate-90" />
-                        <span className="text-xs font-semibold text-[#2a93cb] dark:text-[#66c6e0]">Execute</span>
+                        <span className="text-xs font-semibold text-[#2a93cb] dark:text-[#66c6e0]">
+                          Execute
+                        </span>
                       </div>
                     </div>
 
@@ -202,16 +214,22 @@ export default function CloudMigrationPage() {
                     <div className="bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] rounded-xl p-4 flex items-center gap-3 shadow-md hover:shadow-lg transition-all">
                       <Cloud className="w-8 h-8 text-white" />
                       <div>
-                        <div className="text-sm font-bold text-white">Cloud Ready</div>
-                        <div className="text-xs text-white/90">GCP, Azure, AWS</div>
+                        <div className="text-sm font-bold text-white">
+                          Cloud Ready
+                        </div>
+                        <div className="text-xs text-white/90">
+                          GCP, Azure, AWS
+                        </div>
                       </div>
                     </div>
 
                     {/* Arrow Down */}
-                    <div className="flex justify-center py-2">
+                    <div className="flex justify-center py-1">
                       <div className="flex flex-col items-center gap-1">
                         <ArrowRight className="w-5 h-5 text-[#2a93cb] dark:text-[#66c6e0] transform rotate-90" />
-                        <span className="text-xs font-semibold text-[#2a93cb] dark:text-[#66c6e0]">Optimize</span>
+                        <span className="text-xs font-semibold text-[#2a93cb] dark:text-[#66c6e0]">
+                          Optimize
+                        </span>
                       </div>
                     </div>
 
@@ -221,8 +239,12 @@ export default function CloudMigrationPage() {
                         <CheckCheck className="w-5 h-5 text-white" />
                       </div>
                       <div>
-                        <div className="text-sm font-bold text-green-900 dark:text-green-100">Migration Complete</div>
-                        <div className="text-xs text-green-700 dark:text-green-300">Zero downtime guaranteed</div>
+                        <div className="text-sm font-bold text-green-900 dark:text-green-100">
+                          Migration Complete
+                        </div>
+                        <div className="text-xs text-green-700 dark:text-green-300">
+                          Zero downtime guaranteed
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -249,7 +271,9 @@ export default function CloudMigrationPage() {
                     <div className="text-4xl md:text-5xl font-bold text-[#2a93cb] dark:text-[#66c6e0] mb-2">
                       {stat.stat}
                     </div>
-                    <p className="text-sm md:text-base text-gray-600 dark:text-gray-400 font-medium">{stat.label}</p>
+                    <p className="text-sm md:text-base text-gray-600 dark:text-gray-400 font-medium">
+                      {stat.label}
+                    </p>
                   </div>
                 </div>
               );

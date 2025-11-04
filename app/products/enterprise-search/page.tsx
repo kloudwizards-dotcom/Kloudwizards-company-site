@@ -33,7 +33,8 @@ export default function EnterpriseSearchPage() {
     {
       icon: Zap,
       title: "Lightning Fast Results",
-      description: "Get precise insights instantly, drafted and ready for action",
+      description:
+        "Get precise insights instantly, drafted and ready for action",
     },
     {
       icon: Users,
@@ -109,7 +110,7 @@ export default function EnterpriseSearchPage() {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
-            <div>
+            <div className="mt-6">
               <div className="inline-flex items-center gap-2 bg-gradient-to-r from-[#2a93cb]/10 to-[#66c6e0]/10 dark:from-[#2a93cb]/20 dark:to-[#66c6e0]/20 border border-[#66c6e0]/20 dark:border-[#66c6e0]/30 text-[#2a93cb] dark:text-[#66c6e0] px-4 py-2 rounded-full text-sm font-medium mb-6">
                 <Sparkles className="w-4 h-4" />
                 GyanSarathi - Enterprise Search
@@ -123,9 +124,9 @@ export default function EnterpriseSearchPage() {
               </h1>
 
               <p className="text-base sm:text-lg text-gray-600 dark:text-gray-400 mb-7 leading-relaxed">
-                The agent that searches, synthesizes, and creates. Get the precise
-                insight you need, instantly drafted and ready. Seamlessly search
-                the deepest corners of your data.
+                The agent that searches, synthesizes, and creates. Get the
+                precise insight you need, instantly drafted and ready.
+                Seamlessly search the deepest corners of your data.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center sm:justify-start">
@@ -158,19 +159,27 @@ export default function EnterpriseSearchPage() {
                   <div className="grid grid-cols-2 gap-3 mb-4">
                     <div className="bg-white dark:bg-[#1a1a1a] rounded-lg p-3 border border-gray-200 dark:border-gray-700 flex items-center gap-2">
                       <Database className="w-4 h-4 text-[#2a93cb] dark:text-[#66c6e0]" />
-                      <span className="text-xs font-medium text-gray-700 dark:text-gray-300">Databases</span>
+                      <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
+                        Databases
+                      </span>
                     </div>
                     <div className="bg-white dark:bg-[#1a1a1a] rounded-lg p-3 border border-gray-200 dark:border-gray-700 flex items-center gap-2">
                       <Shield className="w-4 h-4 text-[#2a93cb] dark:text-[#66c6e0]" />
-                      <span className="text-xs font-medium text-gray-700 dark:text-gray-300">Documents</span>
+                      <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
+                        Documents
+                      </span>
                     </div>
                     <div className="bg-white dark:bg-[#1a1a1a] rounded-lg p-3 border border-gray-200 dark:border-gray-700 flex items-center gap-2">
                       <Users className="w-4 h-4 text-[#2a93cb] dark:text-[#66c6e0]" />
-                      <span className="text-xs font-medium text-gray-700 dark:text-gray-300">Teams</span>
+                      <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
+                        Teams
+                      </span>
                     </div>
                     <div className="bg-white dark:bg-[#1a1a1a] rounded-lg p-3 border border-gray-200 dark:border-gray-700 flex items-center gap-2">
                       <BarChart3 className="w-4 h-4 text-[#2a93cb] dark:text-[#66c6e0]" />
-                      <span className="text-xs font-medium text-gray-700 dark:text-gray-300">Analytics</span>
+                      <span className="text-xs font-medium text-gray-700 dark:text-gray-300">
+                        Analytics
+                      </span>
                     </div>
                   </div>
 
@@ -178,7 +187,9 @@ export default function EnterpriseSearchPage() {
                   <div className="bg-white dark:bg-[#1a1a1a] rounded-xl p-4 border-2 border-[#2a93cb]/20 dark:border-[#66c6e0]/30">
                     <div className="flex items-center gap-2 mb-3">
                       <Zap className="w-4 h-4 text-[#2a93cb] dark:text-[#66c6e0]" />
-                      <span className="text-xs font-bold text-gray-900 dark:text-white">Instant Results</span>
+                      <span className="text-xs font-bold text-gray-900 dark:text-white">
+                        Instant Results
+                      </span>
                     </div>
                     <div className="space-y-2">
                       <div className="h-2 bg-gradient-to-r from-[#2a93cb]/40 to-transparent rounded-full w-full"></div>
@@ -192,7 +203,6 @@ export default function EnterpriseSearchPage() {
           </div>
         </div>
       </section>
-
 
       {/* Features Grid */}
       <section className="py-14 bg-gradient-to-br from-blue-50/30 to-cyan-50/20 dark:from-blue-950/10 dark:to-cyan-950/5">
@@ -279,7 +289,6 @@ export default function EnterpriseSearchPage() {
           </div>
         </div>
       </section>
-
 
       {/* Use Cases */}
       <section className="py-14 bg-gradient-to-br from-blue-50/30 to-cyan-50/20 dark:from-blue-950/10 dark:to-cyan-950/5">

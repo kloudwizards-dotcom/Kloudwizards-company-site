@@ -142,17 +142,6 @@ export default function IoTPage() {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid md:grid-cols-2 gap-10 items-center">
-            {/* IMAGE */}
-            <div className="flex justify-center items-center">
-              <Image
-                src="/iot-farming.png"
-                alt="Intelligent Greenhouse Solutions"
-                width={600}
-                height={400}
-                className="rounded-xl shadow-lg w-full h-auto object-cover"
-                priority
-              />
-            </div>
             {/* TEXT */}
             <div className="text-center md:text-left max-w-xl mx-auto md:mx-0">
               <div className="inline-flex items-center gap-2 bg-gradient-to-r from-green-500/10 to-lime-500/10 dark:from-green-500/20 dark:to-lime-500/20 border-2 border-green-500/30 dark:border-green-500/40 text-green-600 dark:text-green-400 px-4 py-2 rounded-full text-sm font-semibold mb-6">
@@ -178,10 +167,20 @@ export default function IoTPage() {
                 </Button>
               </Link>
             </div>
+            {/* IMAGE */}
+            <div className="flex justify-center items-center">
+              <Image
+                src="/iot-farming.png"
+                alt="Intelligent Greenhouse Solutions"
+                width={600}
+                height={400}
+                className="rounded-xl shadow-lg w-full h-auto object-cover"
+                priority
+              />
+            </div>
           </div>
         </div>
       </section>
-
 
       {/* System Architecture Section - NEW */}
       <section className="py-20 bg-white dark:bg-[#0a0a0a] border-y-2 border-gray-200 dark:border-gray-800">
@@ -196,7 +195,8 @@ export default function IoTPage() {
               Smart Greenhouse System Architecture
             </h2>
             <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-              Complete end-to-end IoT architecture from sensors to cloud dashboards with LoRaWAN connectivity and real-time monitoring
+              Complete end-to-end IoT architecture from sensors to cloud
+              dashboards with LoRaWAN connectivity and real-time monitoring
             </p>
           </div>
 
@@ -223,7 +223,8 @@ export default function IoTPage() {
                   LoRa Collectors
                 </h4>
                 <p className="text-sm text-gray-600 dark:text-gray-400">
-                  Wireless sensor nodes collecting environmental data with long-range communication
+                  Wireless sensor nodes collecting environmental data with
+                  long-range communication
                 </p>
               </CardContent>
             </Card>
@@ -265,7 +266,8 @@ export default function IoTPage() {
                   ThingsBoard
                 </h4>
                 <p className="text-sm text-gray-600 dark:text-gray-400">
-                  Real-time dashboards and server-side APIs for monitoring and control
+                  Real-time dashboards and server-side APIs for monitoring and
+                  control
                 </p>
               </CardContent>
             </Card>
@@ -451,8 +453,9 @@ export default function IoTPage() {
               Manufacturing Data Lake
             </h2>
             <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-              Streamline your industrial IoT operations with scalable data lakes,
-              edge analytics, and AI-driven insights for smart manufacturing.
+              Streamline your industrial IoT operations with scalable data
+              lakes, edge analytics, and AI-driven insights for smart
+              manufacturing.
             </p>
           </div>
 
@@ -508,7 +511,8 @@ export default function IoTPage() {
               />
             </div>
             <p className="text-sm text-gray-600 dark:text-gray-400 mt-4 max-w-2xl mx-auto">
-              Scalable, enterprise-grade architecture leveraging Google Cloud Platform for real-time IoT data processing
+              Scalable, enterprise-grade architecture leveraging Google Cloud
+              Platform for real-time IoT data processing
             </p>
           </div>
 
@@ -561,7 +565,6 @@ export default function IoTPage() {
 
       {/* CTA */}
       <section>
-
         {/* Case Study Section - UPDATED */}
         <section className="py-20 bg-white dark:bg-[#0a0a0a] border-y-2 border-gray-200 dark:border-gray-800">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -575,7 +578,8 @@ export default function IoTPage() {
                 Greenhouse IoT Solution in Action
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-                Transforming modern agriculture with IoT-based smart monitoring, automation, and sustainable resource management
+                Transforming modern agriculture with IoT-based smart monitoring,
+                automation, and sustainable resource management
               </p>
             </div>
 
@@ -587,7 +591,10 @@ export default function IoTPage() {
                     The Challenge
                   </h3>
                   <p className="text-gray-600 dark:text-gray-400 mb-4">
-                    With increasing global population and diminishing arable land, conventional farming methods are proving inefficient due to excessive resource consumption and susceptibility to climate change.
+                    With increasing global population and diminishing arable
+                    land, conventional farming methods are proving inefficient
+                    due to excessive resource consumption and susceptibility to
+                    climate change.
                   </p>
                   <ul className="space-y-3">
                     {[
@@ -614,7 +621,9 @@ export default function IoTPage() {
                     The Solution
                   </h3>
                   <p className="text-gray-600 dark:text-gray-400 mb-4">
-                    IoT-based smart greenhouse solution integrating technology, big data analytics, and AI for precise environmental control and optimal crop growth.
+                    IoT-based smart greenhouse solution integrating technology,
+                    big data analytics, and AI for precise environmental control
+                    and optimal crop growth.
                   </p>
                   <ul className="space-y-3">
                     {[
@@ -654,15 +663,20 @@ export default function IoTPage() {
                     </h4>
                     <div className="space-y-2 text-sm text-gray-600 dark:text-gray-400 mb-4">
                       <p>
-                        <span className="font-semibold">Range:</span> -40°C to 80°C, 0-100% RH
+                        <span className="font-semibold">Range:</span> -40°C to
+                        80°C, 0-100% RH
                       </p>
                       <p>
-                        <span className="font-semibold">Deployment:</span> Sensors placed 50cm above crop canopy (1 per 200㎡)
+                        <span className="font-semibold">Deployment:</span>{" "}
+                        Sensors placed 50cm above crop canopy (1 per 200㎡)
                       </p>
                     </div>
                     <div className="bg-gradient-to-br from-green-50 to-lime-50 dark:from-green-950/20 dark:to-lime-950/10 p-3 rounded-lg border border-green-200 dark:border-green-800">
                       <p className="text-xs text-gray-700 dark:text-gray-300">
-                        <span className="font-semibold">Automated Action:</span> When temperature exceeds 30°C, cooling curtain activates. If humidity surpasses 85%, top windows open for ventilation.
+                        <span className="font-semibold">Automated Action:</span>{" "}
+                        When temperature exceeds 30°C, cooling curtain
+                        activates. If humidity surpasses 85%, top windows open
+                        for ventilation.
                       </p>
                     </div>
                   </CardContent>
@@ -679,17 +693,27 @@ export default function IoTPage() {
                     </h4>
                     <div className="space-y-2 text-sm mb-4">
                       <div className="flex items-start gap-2">
-                        <span className="font-semibold text-gray-700 dark:text-gray-300">pH Sensor:</span>
-                        <span className="text-gray-600 dark:text-gray-400">0-14 pH, ±0.1 accuracy</span>
+                        <span className="font-semibold text-gray-700 dark:text-gray-300">
+                          pH Sensor:
+                        </span>
+                        <span className="text-gray-600 dark:text-gray-400">
+                          0-14 pH, ±0.1 accuracy
+                        </span>
                       </div>
                       <div className="flex items-start gap-2">
-                        <span className="font-semibold text-gray-700 dark:text-gray-300">NPK Sensor:</span>
-                        <span className="text-gray-600 dark:text-gray-400">0-2000 mg/kg, 1 mg/kg accuracy</span>
+                        <span className="font-semibold text-gray-700 dark:text-gray-300">
+                          NPK Sensor:
+                        </span>
+                        <span className="text-gray-600 dark:text-gray-400">
+                          0-2000 mg/kg, 1 mg/kg accuracy
+                        </span>
                       </div>
                     </div>
                     <div className="bg-gradient-to-br from-green-50 to-lime-50 dark:from-green-950/20 dark:to-lime-950/10 p-3 rounded-lg border border-green-200 dark:border-green-800">
                       <p className="text-xs text-gray-700 dark:text-gray-300">
-                        <span className="font-semibold">Result:</span> 30-50% reduction in water and fertilizer waste, prevents soil degradation
+                        <span className="font-semibold">Result:</span> 30-50%
+                        reduction in water and fertilizer waste, prevents soil
+                        degradation
                       </p>
                     </div>
                   </CardContent>
@@ -720,7 +744,9 @@ export default function IoTPage() {
                     </ul>
                     <div className="bg-gradient-to-br from-green-50 to-lime-50 dark:from-green-950/20 dark:to-lime-950/10 p-3 rounded-lg border border-green-200 dark:border-green-800">
                       <p className="text-xs text-gray-700 dark:text-gray-300">
-                        <span className="font-semibold">Benefit:</span> Prevents fungal and bacterial growth, ensuring optimal microclimate
+                        <span className="font-semibold">Benefit:</span> Prevents
+                        fungal and bacterial growth, ensuring optimal
+                        microclimate
                       </p>
                     </div>
                   </CardContent>
@@ -745,7 +771,8 @@ export default function IoTPage() {
                         Data Analytics & Reporting
                       </h4>
                       <p className="text-sm text-gray-600 dark:text-gray-400">
-                        Provides insights for better decision-making with comprehensive data visualization
+                        Provides insights for better decision-making with
+                        comprehensive data visualization
                       </p>
                     </div>
 
@@ -757,7 +784,8 @@ export default function IoTPage() {
                         Mobile & Web Dashboard
                       </h4>
                       <p className="text-sm text-gray-600 dark:text-gray-400">
-                        Track parameters and adjust settings remotely via intuitive interface
+                        Track parameters and adjust settings remotely via
+                        intuitive interface
                       </p>
                     </div>
 
@@ -769,7 +797,8 @@ export default function IoTPage() {
                         Alerts & Notifications
                       </h4>
                       <p className="text-sm text-gray-600 dark:text-gray-400">
-                        Instant alerts for abnormal conditions ensuring timely interventions
+                        Instant alerts for abnormal conditions ensuring timely
+                        interventions
                       </p>
                     </div>
                   </div>
@@ -796,32 +825,48 @@ export default function IoTPage() {
 
                 <div className="grid md:grid-cols-3 gap-6">
                   <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
-                    <div className="text-4xl font-bold text-white mb-2">10-15%</div>
-                    <p className="text-white/90 font-medium">Increase in crop yield with consistent quality in sugar content and fruit shape</p>
+                    <div className="text-4xl font-bold text-white mb-2">
+                      10-15%
+                    </div>
+                    <p className="text-white/90 font-medium">
+                      Increase in crop yield with consistent quality in sugar
+                      content and fruit shape
+                    </p>
                   </div>
 
                   <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
-                    <div className="text-4xl font-bold text-white mb-2">30-50%</div>
-                    <p className="text-white/90 font-medium">Reduction in water and fertilizer waste through intelligent management</p>
+                    <div className="text-4xl font-bold text-white mb-2">
+                      30-50%
+                    </div>
+                    <p className="text-white/90 font-medium">
+                      Reduction in water and fertilizer waste through
+                      intelligent management
+                    </p>
                   </div>
 
                   <div className="bg-white/10 backdrop-blur-sm rounded-xl p-6 border border-white/20">
-                    <div className="text-4xl font-bold text-white mb-2">100%</div>
-                    <p className="text-white/90 font-medium">Prevention of fungal and bacterial growth with optimal microclimate control</p>
+                    <div className="text-4xl font-bold text-white mb-2">
+                      100%
+                    </div>
+                    <p className="text-white/90 font-medium">
+                      Prevention of fungal and bacterial growth with optimal
+                      microclimate control
+                    </p>
                   </div>
                 </div>
 
                 <div className="mt-8 text-center">
                   <p className="text-white/90 text-lg italic">
-                    &quot;IoT-powered greenhouse solutions transform modern agriculture by optimizing growing conditions, automating resource management, and reducing environmental impact.&quot;
+                    &quot;IoT-powered greenhouse solutions transform modern
+                    agriculture by optimizing growing conditions, automating
+                    resource management, and reducing environmental
+                    impact.&quot;
                   </p>
                 </div>
               </div>
             </div>
           </div>
         </section>
-
-
 
         {/* ACCELERATE YOUR DIGITAL TRANSFORMATION SECTION */}
         <section className="relative py-20 overflow-hidden bg-gradient-to-b from-white to-green-50/30 dark:from-gray-900 dark:to-black dark:dark:from-[#0f0f0f] dark:to-[#000000]">
@@ -866,7 +911,6 @@ export default function IoTPage() {
 
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="grid lg:grid-cols-2 gap-12 items-center py-12">
-
               {/* LEFT CONTENT */}
               <div>
                 <h2 className="section-title text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight text-gray-900 dark:text-white">
@@ -877,7 +921,9 @@ export default function IoTPage() {
                 </h2>
 
                 <p className="section-desc text-lg text-gray-600 dark:text-gray-300 mb-8 leading-relaxed max-w-lg">
-                  KloudWizard&apos;s IoT solutions bring intelligence, automation, and scalability to every operation. Transform data into actionable insights for sustainable growth.
+                  KloudWizard&apos;s IoT solutions bring intelligence,
+                  automation, and scalability to every operation. Transform data
+                  into actionable insights for sustainable growth.
                 </p>
 
                 <div className="section-button flex flex-col sm:flex-row gap-4">
@@ -918,7 +964,7 @@ export default function IoTPage() {
 
                     <div className="relative z-10 space-y-6">
                       <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
-                         Why Choose Our IoT Solutions?
+                        Why Choose Our IoT Solutions?
                       </h3>
 
                       {[
@@ -944,8 +990,12 @@ export default function IoTPage() {
                             <CheckCircle className="w-5 h-5 text-white" />
                           </div>
                           <div>
-                            <p className="font-semibold text-gray-900 dark:text-white mb-1">{item.title}</p>
-                            <p className="text-sm text-gray-600 dark:text-gray-300">{item.desc}</p>
+                            <p className="font-semibold text-gray-900 dark:text-white mb-1">
+                              {item.title}
+                            </p>
+                            <p className="text-sm text-gray-600 dark:text-gray-300">
+                              {item.desc}
+                            </p>
                           </div>
                         </div>
                       ))}
@@ -953,7 +1003,6 @@ export default function IoTPage() {
                   </div>
                 </div>
               </div>
-
             </div>
 
             {/* BOTTOM STATS */}
@@ -967,14 +1016,14 @@ export default function IoTPage() {
                   <p className="text-4xl font-bold bg-gradient-to-r from-green-600 dark:from-green-400 to-lime-600 dark:to-lime-400 bg-clip-text text-transparent mb-2 group-hover:scale-110 transition-transform">
                     {stat.value}
                   </p>
-                  <p className="text-gray-600 dark:text-gray-400">{stat.label}</p>
+                  <p className="text-gray-600 dark:text-gray-400">
+                    {stat.label}
+                  </p>
                 </div>
               ))}
             </div>
           </div>
         </section>
-
-
       </section>
 
       <Footer />

@@ -30,6 +30,7 @@ import {
   CheckCircle2,
   Sparkles,
 } from "lucide-react";
+import Image from "next/image";
 
 export default function Home() {
   const products = [
@@ -239,8 +240,7 @@ export default function Home() {
         <div className="absolute -bottom-40 -left-40 w-80 h-80 bg-gradient-to-tr from-[#66c6e0]/20 to-[#2a93cb]/10 rounded-full blur-3xl opacity-40"></div>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-
+          <div className="grid lg:grid-cols-2 gap-12 items-center relative">
             {/* LEFT SIDE */}
             <div>
               <div className="hero-badge inline-flex items-center gap-2 bg-gradient-to-r from-[#2a93cb]/10 to-[#66c6e0]/10 dark:from-[#2a93cb]/20 dark:to-[#66c6e0]/20 border border-[#66c6e0]/20 dark:border-[#66c6e0]/30 text-[#2a93cb] dark:text-[#66c6e0] px-4 py-2 rounded-full text-sm font-medium mb-6">
@@ -248,7 +248,7 @@ export default function Home() {
                 AI-Powered Cloud Excellence
               </div>
 
-              <h1 className="hero-title text-5xl sm:text-6xl md:text-7xl font-bold mb-6 leading-tight text-gray-900 dark:text-white">
+              <h1 className="hero-title text-5xl sm:text-6xl md:text-7xl font-bold  leading-tight text-gray-900 dark:text-white">
                 Transform Your{" "}
                 <span className="bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] bg-clip-text text-transparent">
                   Business
@@ -256,7 +256,8 @@ export default function Home() {
               </h1>
 
               <p className="hero-desc text-lg sm:text-xl text-gray-600 dark:text-gray-400 mb-8 leading-relaxed max-w-lg">
-                World-class Cloud Solutions across GCP & Azure. Migrate, modernize, and scale with confidence.
+                World-class Cloud Solutions across GCP & Azure. Migrate,
+                modernize, and scale with confidence.
               </p>
 
               <div className="hero-buttons flex flex-col sm:flex-row gap-4">
@@ -278,24 +279,30 @@ export default function Home() {
             </div>
 
             {/* RIGHT SIDE - VISUAL */}
-            <div className="hero-image hidden lg:flex justify-center items-center">
-              <div className="relative w-full max-w-md h-96">
+            <div className="absolute hero-image hidden lg:flex justify-center items-center w-[45vw]  bottom-[-60] right-[-30] m">
+              <div className=" w-full  ">
                 {/* Animated background glow */}
-                <div className="absolute inset-0 bg-gradient-to-br from-[#2a93cb]/30 to-[#66c6e0]/20 rounded-3xl blur-2xl"></div>
+                <div className="absolute inset-0 bg-gradient-to-br from-[#2a93cb]/30 to-[#66c6e0]/20 rounded-6xl blur-2xl"></div>
 
+                <Image
+                  src={"/hero2.png"}
+                  alt="hero"
+                  width={2000}
+                  height={2000}
+                  className=""
+                />
                 {/* Main card */}
-                <div className="relative bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-950/40 dark:to-cyan-950/30 rounded-3xl p-8 border-2 border-blue-100/50 dark:border-blue-800/30 backdrop-blur-xl shadow-2xl h-full flex flex-col items-center justify-center gap-8">
-
-                  {/* Cloud icon */}
-                  <div className="relative">
+                {/* <div className="relative bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-950/40 dark:to-cyan-950/30 rounded-3xl p-8 border-2 border-blue-100/50 dark:border-blue-800/30 backdrop-blur-xl shadow-2xl h-full flex flex-col items-center justify-center gap-8"> */}
+                {/* Cloud icon */}
+                {/* <div className="relative">
                     <div className="absolute inset-0 bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] rounded-full blur-2xl opacity-40"></div>
                     <div className="relative w-28 h-28 bg-gradient-to-br from-[#2a93cb] to-[#66c6e0] rounded-full flex items-center justify-center shadow-lg bouncing-icon">
                       <Cloud className="w-14 h-14 text-white" />
                     </div>
-                  </div>
+                  </div> */}
 
-                  {/* Feature cards */}
-                  <div className="w-full space-y-3">
+                {/* Feature cards */}
+                {/* <div className="w-full space-y-3">
                     {[
                       { label: "Multi-Cloud", delay: "0.4s" },
                       { label: "AI & GenAI", delay: "0.5s" },
@@ -310,17 +317,18 @@ export default function Home() {
                         }}
                       >
                         <div className="w-2 h-2 bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] rounded-full"></div>
-                        <span className="text-sm font-semibold text-gray-900 dark:text-white">{feature.label}</span>
+                        <span className="text-sm font-semibold text-gray-900 dark:text-white">
+                          {feature.label}
+                        </span>
                       </div>
                     ))}
-                  </div>
-                </div>
+                  </div> */}
+                {/* </div> */}
               </div>
             </div>
           </div>
         </div>
       </section>
-
 
       {/* Stats Section */}
       <section className="py-14 bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] dark:from-[#1a5f7d] dark:to-[#3a8fa3] relative overflow-hidden">
@@ -477,7 +485,6 @@ export default function Home() {
         </div>
       </section>
 
-
       {/* Products Section */}
       <section
         id="products"
@@ -627,7 +634,6 @@ export default function Home() {
                   <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[97%] h-1 overflow-hidden rounded-full">
                     <div className="h-full bg-gradient-to-r from-[#2a93cb] to-[#66c6e0] opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                   </div>
-
                 </div>
               );
             })}
@@ -636,7 +642,10 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section id="contact" className="py-14 bg-white dark:bg-[#0a0a0a] relative overflow-hidden">
+      <section
+        id="contact"
+        className="py-14 bg-white dark:bg-[#0a0a0a] relative overflow-hidden"
+      >
         <div className="absolute inset-0 bg-gradient-to-br from-blue-50/50 to-cyan-50/30 dark:from-blue-950/20 dark:to-cyan-950/10"></div>
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
