@@ -35,13 +35,16 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 md:gap-3 flex-shrink-0">
+          <Link
+            href="/"
+            className="flex items-center gap-2 md:gap-3 flex-shrink-0"
+          >
             <Image
               src="/Logo-WZ.png"
               alt="Kloudwizards Logo"
-              width={40}
-              height={40}
-              className="w-8 h-8 sm:w-10 sm:h-10"
+              width={60}
+              height={60}
+              className=" "
             />
             <span className="font-bold text-lg sm:text-xl">
               <span className="text-[#66c6e0]">Kloud</span>
@@ -138,8 +141,9 @@ export default function Header() {
               >
                 Products
                 <ChevronDown
-                  className={`w-5 h-5 transition-transform ${openDropdown === "products" ? "rotate-180" : ""
-                    }`}
+                  className={`w-5 h-5 transition-transform ${
+                    openDropdown === "products" ? "rotate-180" : ""
+                  }`}
                 />
               </button>
               {openDropdown === "products" && (
@@ -170,8 +174,9 @@ export default function Header() {
               >
                 Solutions
                 <ChevronDown
-                  className={`w-5 h-5 transition-transform ${openDropdown === "solutions" ? "rotate-180" : ""
-                    }`}
+                  className={`w-5 h-5 transition-transform ${
+                    openDropdown === "solutions" ? "rotate-180" : ""
+                  }`}
                 />
               </button>
               {openDropdown === "solutions" && (
@@ -201,11 +206,7 @@ export default function Header() {
 
             {/* Mobile Contact Button */}
             <div className="px-4 py-3 flex gap-2">
-              <Link
-                href="/contact"
-                className="flex-1"
-                onClick={handleNavClick}
-              >
+              <Link href="/contact" className="flex-1" onClick={handleNavClick}>
                 <Button className="w-full bg-[#2a93cb] hover:bg-[#2a93cb]/90 text-white dark:bg-[#66c6e0] dark:hover:bg-[#66c6e0]/90 dark:text-gray-900">
                   Contact Us
                 </Button>
