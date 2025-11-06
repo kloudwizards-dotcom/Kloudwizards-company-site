@@ -18,11 +18,11 @@ export function ThemeToggle() {
     <div className="flex items-center gap-2">
       <Switch
         checked={theme === "dark"}
-        onCheckedChange={checked => setTheme(checked ? "dark" : "light")}
+        onCheckedChange={(checked) => setTheme(checked ? "dark" : "light")}
         aria-label="Toggle theme"
         className="data-[state=checked]:bg-[#66c6e0] data-[state=unchecked]:bg-gray-300"
       />
-      <span className="text-sm font-medium text-gray-700 dark:text-gray-300 select-none">
+      <span className="hidden sm:block text-sm font-medium text-gray-700 dark:text-gray-300 select-none">
         Dark mode
       </span>
     </div>
