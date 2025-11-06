@@ -569,7 +569,7 @@ export default function IoTPage() {
         <section className="py-20 bg-white dark:bg-[#0a0a0a] border-y-2 border-gray-200 dark:border-gray-800">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-14">
-              <div className="inline-flex items-center gap-2 bg-gradient-to-r from-green-500/10 to-lime-500/10 dark:from-green-500/20 dark:to-lime-500/20 border border-green-500/20 dark:border-green-500/30 text-green-600 dark:text-green-400 px-4 py-2 rounded-full text-sm font-medium mb-6">
+              <div className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20 border border-blue-500/20 dark:border-blue-500/30 text-blue-600 dark:text-blue-400 px-4 py-2 rounded-full text-sm font-medium mb-6">
                 <Sparkles className="w-4 h-4" />
                 Real-World Implementation
               </div>
@@ -615,7 +615,7 @@ export default function IoTPage() {
                 </CardContent>
               </Card>
 
-              <Card className="border-2 border-green-500 dark:border-green-400 bg-white dark:bg-[#1a1a1a] hover:shadow-lg hover:shadow-green-100/50 dark:hover:shadow-green-900/20 transition-all">
+              <Card className="border-2 border-blue-500 dark:border-blue-400 bg-white dark:bg-[#1a1a1a] hover:shadow-lg hover:shadow-blue-100/50 dark:hover:shadow-blue-900/20 transition-all">
                 <CardContent className="p-8">
                   <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-4">
                     The Solution
@@ -636,7 +636,7 @@ export default function IoTPage() {
                         key={idx}
                         className="flex items-start gap-2 text-sm text-gray-700 dark:text-gray-300"
                       >
-                        <CheckCircle2 className="w-4 h-4 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-4 h-4 text-blue-600 dark:text-blue-400 flex-shrink-0 mt-0.5" />
                         {solution}
                       </li>
                     ))}
@@ -653,10 +653,10 @@ export default function IoTPage() {
 
               <div className="grid md:grid-cols-3 gap-6">
                 {/* Temperature & Humidity */}
-                <Card className="border-2 border-gray-200 dark:border-gray-700 hover:border-green-500 dark:hover:border-green-400 transition-all bg-white dark:bg-[#1a1a1a] hover:shadow-lg hover:shadow-green-100/50 dark:hover:shadow-green-900/20">
+                <Card className="border-2 border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-all bg-white dark:bg-[#1a1a1a] hover:shadow-lg hover:shadow-blue-100/50 dark:hover:shadow-blue-900/20">
                   <CardContent className="p-6">
-                    <div className="w-12 h-12 bg-gradient-to-br from-green-500/10 to-lime-500/10 dark:from-green-500/20 dark:to-lime-500/20 rounded-xl flex items-center justify-center mb-4 border-2 border-green-500/20 dark:border-green-500/30">
-                      <Thermometer className="w-6 h-6 text-green-600 dark:text-green-400" />
+                    <div className="w-12 h-12 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20 rounded-xl flex items-center justify-center mb-4 border-2 border-blue-500/20 dark:border-blue-500/30">
+                      <Thermometer className="w-6 h-6 text-blue-600 dark:text-blue-400" />
                     </div>
                     <h4 className="font-bold text-gray-900 dark:text-white mb-3">
                       Temperature & Humidity Control
@@ -671,7 +671,7 @@ export default function IoTPage() {
                         Sensors placed 50cm above crop canopy (1 per 200㎡)
                       </p>
                     </div>
-                    <div className="bg-gradient-to-br from-green-50 to-lime-50 dark:from-green-950/20 dark:to-lime-950/10 p-3 rounded-lg border border-green-200 dark:border-green-800">
+                    <div className="bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-950/20 dark:to-cyan-950/10 p-3 rounded-lg border border-blue-200 dark:border-blue-800">
                       <p className="text-xs text-gray-700 dark:text-gray-300">
                         <span className="font-semibold">Automated Action:</span>{" "}
                         When temperature exceeds 30°C, cooling curtain
@@ -683,10 +683,10 @@ export default function IoTPage() {
                 </Card>
 
                 {/* Soil Health */}
-                <Card className="border-2 border-gray-200 dark:border-gray-700 hover:border-green-500 dark:hover:border-green-400 transition-all bg-white dark:bg-[#1a1a1a] hover:shadow-lg hover:shadow-green-100/50 dark:hover:shadow-green-900/20">
+                <Card className="border-2 border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-all bg-white dark:bg-[#1a1a1a] hover:shadow-lg hover:shadow-blue-100/50 dark:hover:shadow-blue-900/20">
                   <CardContent className="p-6">
-                    <div className="w-12 h-12 bg-gradient-to-br from-green-500/10 to-lime-500/10 dark:from-green-500/20 dark:to-lime-500/20 rounded-xl flex items-center justify-center mb-4 border-2 border-green-500/20 dark:border-green-500/30">
-                      <Leaf className="w-6 h-6 text-green-600 dark:text-green-400" />
+                    <div className="w-12 h-12 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20 rounded-xl flex items-center justify-center mb-4 border-2 border-blue-500/20 dark:border-blue-500/30">
+                      <Leaf className="w-6 h-6 text-blue-600 dark:text-blue-400" />
                     </div>
                     <h4 className="font-bold text-gray-900 dark:text-white mb-3">
                       Soil Health Monitoring
@@ -709,7 +709,7 @@ export default function IoTPage() {
                         </span>
                       </div>
                     </div>
-                    <div className="bg-gradient-to-br from-green-50 to-lime-50 dark:from-green-950/20 dark:to-lime-950/10 p-3 rounded-lg border border-green-200 dark:border-green-800">
+                    <div className="bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-950/20 dark:to-cyan-950/10 p-3 rounded-lg border border-blue-200 dark:border-blue-800">
                       <p className="text-xs text-gray-700 dark:text-gray-300">
                         <span className="font-semibold">Result:</span> 30-50%
                         reduction in water and fertilizer waste, prevents soil
@@ -720,29 +720,29 @@ export default function IoTPage() {
                 </Card>
 
                 {/* Air Quality */}
-                <Card className="border-2 border-gray-200 dark:border-gray-700 hover:border-green-500 dark:hover:border-green-400 transition-all bg-white dark:bg-[#1a1a1a] hover:shadow-lg hover:shadow-green-100/50 dark:hover:shadow-green-900/20">
+                <Card className="border-2 border-gray-200 dark:border-gray-700 hover:border-blue-500 dark:hover:border-blue-400 transition-all bg-white dark:bg-[#1a1a1a] hover:shadow-lg hover:shadow-blue-100/50 dark:hover:shadow-blue-900/20">
                   <CardContent className="p-6">
-                    <div className="w-12 h-12 bg-gradient-to-br from-green-500/10 to-lime-500/10 dark:from-green-500/20 dark:to-lime-500/20 rounded-xl flex items-center justify-center mb-4 border-2 border-green-500/20 dark:border-green-500/30">
-                      <Droplets className="w-6 h-6 text-green-600 dark:text-green-400" />
+                    <div className="w-12 h-12 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20 rounded-xl flex items-center justify-center mb-4 border-2 border-blue-500/20 dark:border-blue-500/30">
+                      <Droplets className="w-6 h-6 text-blue-600 dark:text-blue-400" />
                     </div>
                     <h4 className="font-bold text-gray-900 dark:text-white mb-3">
                       Air Quality Management
                     </h4>
                     <ul className="space-y-2 text-sm text-gray-600 dark:text-gray-400 mb-4">
                       <li className="flex items-start gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-4 h-4 text-blue-600 dark:text-blue-400 flex-shrink-0 mt-0.5" />
                         Misting system activates above 30°C
                       </li>
                       <li className="flex items-start gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-4 h-4 text-blue-600 dark:text-blue-400 flex-shrink-0 mt-0.5" />
                         Humidifiers trigger when moisture drops
                       </li>
                       <li className="flex items-start gap-2">
-                        <CheckCircle2 className="w-4 h-4 text-green-600 dark:text-green-400 flex-shrink-0 mt-0.5" />
+                        <CheckCircle2 className="w-4 h-4 text-blue-600 dark:text-blue-400 flex-shrink-0 mt-0.5" />
                         Exhaust fans activate for high CO₂
                       </li>
                     </ul>
-                    <div className="bg-gradient-to-br from-green-50 to-lime-50 dark:from-green-950/20 dark:to-lime-950/10 p-3 rounded-lg border border-green-200 dark:border-green-800">
+                    <div className="bg-gradient-to-br from-blue-50 to-cyan-50 dark:from-blue-950/20 dark:to-cyan-950/10 p-3 rounded-lg border border-blue-200 dark:border-blue-800">
                       <p className="text-xs text-gray-700 dark:text-gray-300">
                         <span className="font-semibold">Benefit:</span> Prevents
                         fungal and bacterial growth, ensuring optimal
@@ -764,8 +764,8 @@ export default function IoTPage() {
                 <CardContent className="p-8">
                   <div className="grid md:grid-cols-3 gap-8">
                     <div className="text-center">
-                      <div className="w-16 h-16 bg-gradient-to-br from-green-500/10 to-lime-500/10 dark:from-green-500/20 dark:to-lime-500/20 rounded-xl flex items-center justify-center mx-auto mb-4 border-2 border-green-500/20 dark:border-green-500/30">
-                        <TrendingUp className="w-8 h-8 text-green-600 dark:text-green-400" />
+                      <div className="w-16 h-16 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20 rounded-xl flex items-center justify-center mx-auto mb-4 border-2 border-blue-500/20 dark:border-blue-500/30">
+                        <TrendingUp className="w-8 h-8 text-blue-600 dark:text-blue-400" />
                       </div>
                       <h4 className="font-bold text-gray-900 dark:text-white mb-2">
                         Data Analytics & Reporting
@@ -777,8 +777,8 @@ export default function IoTPage() {
                     </div>
 
                     <div className="text-center">
-                      <div className="w-16 h-16 bg-gradient-to-br from-green-500/10 to-lime-500/10 dark:from-green-500/20 dark:to-lime-500/20 rounded-xl flex items-center justify-center mx-auto mb-4 border-2 border-green-500/20 dark:border-green-500/30">
-                        <Cloud className="w-8 h-8 text-green-600 dark:text-green-400" />
+                      <div className="w-16 h-16 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20 rounded-xl flex items-center justify-center mx-auto mb-4 border-2 border-blue-500/20 dark:border-blue-500/30">
+                        <Cloud className="w-8 h-8 text-blue-600 dark:text-blue-400" />
                       </div>
                       <h4 className="font-bold text-gray-900 dark:text-white mb-2">
                         Mobile & Web Dashboard
@@ -790,8 +790,8 @@ export default function IoTPage() {
                     </div>
 
                     <div className="text-center">
-                      <div className="w-16 h-16 bg-gradient-to-br from-green-500/10 to-lime-500/10 dark:from-green-500/20 dark:to-lime-500/20 rounded-xl flex items-center justify-center mx-auto mb-4 border-2 border-green-500/20 dark:border-green-500/30">
-                        <Sparkles className="w-8 h-8 text-green-600 dark:text-green-400" />
+                      <div className="w-16 h-16 bg-gradient-to-br from-blue-500/10 to-cyan-500/10 dark:from-blue-500/20 dark:to-cyan-500/20 rounded-xl flex items-center justify-center mx-auto mb-4 border-2 border-blue-500/20 dark:border-blue-500/30">
+                        <Sparkles className="w-8 h-8 text-blue-600 dark:text-blue-400" />
                       </div>
                       <h4 className="font-bold text-gray-900 dark:text-white mb-2">
                         Alerts & Notifications
@@ -807,7 +807,7 @@ export default function IoTPage() {
             </div>
 
             {/* Results & Impact */}
-            <div className="bg-gradient-to-br from-green-600 to-lime-600 dark:from-green-700 dark:to-lime-700 rounded-2xl p-8 md:p-12 relative overflow-hidden">
+            <div className="bg-gradient-to-br from-blue-600 to-cyan-600 dark:from-blue-700 dark:to-cyan-700 rounded-2xl p-8 md:p-12 relative overflow-hidden">
               <div className="absolute inset-0 opacity-10">
                 <div
                   className="absolute inset-0"
@@ -903,7 +903,7 @@ export default function IoTPage() {
             <div
               className="absolute inset-0"
               style={{
-                backgroundImage: `radial-gradient(circle at 1px 1px, #22c55e 1px, transparent 0)`,
+                backgroundImage: `radial-gradient(circle at 1px 1px, #3b82f6 1px, transparent 0)`,
                 backgroundSize: "50px 50px",
               }}
             ></div>
@@ -915,7 +915,7 @@ export default function IoTPage() {
               <div>
                 <h2 className="section-title text-4xl sm:text-5xl md:text-6xl font-bold mb-6 leading-tight text-gray-900 dark:text-white">
                   Accelerate Your Digital{" "}
-                  <span className="bg-gradient-to-r from-green-600 dark:from-green-400 via-lime-600 dark:via-lime-400 to-green-600 dark:to-green-400 bg-clip-text text-transparent">
+                  <span className="bg-gradient-to-r from-blue-600 dark:from-blue-400 via-cyan-600 dark:via-cyan-400 to-blue-600 dark:to-blue-400 bg-clip-text text-transparent">
                     Transformation with IoT
                   </span>
                 </h2>
@@ -928,7 +928,7 @@ export default function IoTPage() {
 
                 <div className="section-button flex flex-col sm:flex-row gap-4">
                   <Link href="/contact">
-                    <Button className="bg-gradient-to-r from-green-600 to-lime-600 hover:from-green-600/90 hover:to-lime-600/90 dark:from-green-500 dark:to-lime-500 dark:hover:from-green-500/90 dark:hover:to-lime-500/90 text-white px-8 py-6 text-base font-semibold shadow-lg hover:shadow-xl transition-all">
+                    <Button className="bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-600/90 hover:to-cyan-600/90 dark:from-blue-500 dark:to-cyan-500 dark:hover:from-blue-500/90 dark:hover:to-cyan-500/90 text-white px-8 py-6 text-base font-semibold shadow-lg hover:shadow-xl transition-all">
                       Request Demo
                       <ArrowRight className="w-4 h-4 ml-2" />
                     </Button>
@@ -936,7 +936,7 @@ export default function IoTPage() {
                   <Link href="#solutions">
                     <Button
                       variant="outline"
-                      className="border-2 border-green-600 dark:border-white text-green-600 dark:text-white hover:bg-green-50 dark:hover:bg-white/10 px-8 py-6 text-base font-semibold"
+                      className="border-2 border-blue-600 dark:border-white text-blue-600 dark:text-white hover:bg-blue-50 dark:hover:bg-white/10 px-8 py-6 text-base font-semibold"
                     >
                       Explore Solutions
                     </Button>
@@ -947,16 +947,16 @@ export default function IoTPage() {
               {/* RIGHT HIGHLIGHT BOX */}
               <div className="section-highlight">
                 <div className="relative">
-                  <div className="absolute inset-0 bg-gradient-to-br from-green-500/15 dark:from-green-500/20 to-lime-500/10 dark:to-lime-500/20 rounded-2xl blur-xl"></div>
+                  <div className="absolute inset-0 bg-gradient-to-br from-blue-500/15 dark:from-blue-500/20 to-cyan-500/10 dark:to-cyan-500/20 rounded-2xl blur-xl"></div>
 
-                  <div className="relative bg-gradient-to-br from-green-50 dark:from-green-900/40 to-lime-50 dark:to-lime-900/20 backdrop-blur-sm border-2 border-green-200 dark:border-green-500/30 rounded-2xl p-8 overflow-hidden">
+                  <div className="relative bg-gradient-to-br from-blue-50 dark:from-blue-900/40 to-cyan-50 dark:to-cyan-900/20 backdrop-blur-sm border-2 border-blue-200 dark:border-blue-500/30 rounded-2xl p-8 overflow-hidden">
                     {/* Animated background grid */}
                     <div className="absolute inset-0 opacity-[0.05] dark:opacity-10">
                       <div
                         className="absolute inset-0"
                         style={{
-                          backgroundImage: `linear-gradient(0deg, transparent 24%, rgba(34, 197, 94, 0.5) 25%, rgba(34, 197, 94, 0.5) 26%, transparent 27%, transparent 74%, rgba(34, 197, 94, 0.5) 75%, rgba(34, 197, 94, 0.5) 76%, transparent 77%, transparent),
-                                    linear-gradient(90deg, transparent 24%, rgba(34, 197, 94, 0.5) 25%, rgba(34, 197, 94, 0.5) 26%, transparent 27%, transparent 74%, rgba(34, 197, 94, 0.5) 75%, rgba(34, 197, 94, 0.5) 76%, transparent 77%, transparent)`,
+                          backgroundImage: `linear-gradient(0deg, transparent 24%, rgba(59, 130, 246, 0.5) 25%, rgba(59, 130, 246, 0.5) 26%, transparent 27%, transparent 74%, rgba(59, 130, 246, 0.5) 75%, rgba(59, 130, 246, 0.5) 76%, transparent 77%, transparent),
+                                    linear-gradient(90deg, transparent 24%, rgba(59, 130, 246, 0.5) 25%, rgba(59, 130, 246, 0.5) 26%, transparent 27%, transparent 74%, rgba(59, 130, 246, 0.5) 75%, rgba(59, 130, 246, 0.5) 76%, transparent 77%, transparent)`,
                           backgroundSize: "50px 50px",
                         }}
                       ></div>
@@ -986,7 +986,7 @@ export default function IoTPage() {
                         },
                       ].map((item, idx) => (
                         <div key={idx} className="flex items-start gap-3 group">
-                          <div className="w-8 h-8 bg-gradient-to-br from-green-600 dark:from-green-400 to-lime-600 dark:to-lime-400 rounded-lg flex items-center justify-center flex-shrink-0 mt-1 group-hover:scale-110 transition-transform shadow-sm">
+                          <div className="w-8 h-8 bg-gradient-to-br from-blue-600 dark:from-blue-400 to-cyan-600 dark:to-cyan-400 rounded-lg flex items-center justify-center flex-shrink-0 mt-1 group-hover:scale-110 transition-transform shadow-sm">
                             <CheckCircle className="w-5 h-5 text-white" />
                           </div>
                           <div>
@@ -1013,7 +1013,7 @@ export default function IoTPage() {
                 { value: "50%", label: "Cost Reduction" },
               ].map((stat, idx) => (
                 <div key={idx} className="text-center group">
-                  <p className="text-4xl font-bold bg-gradient-to-r from-green-600 dark:from-green-400 to-lime-600 dark:to-lime-400 bg-clip-text text-transparent mb-2 group-hover:scale-110 transition-transform">
+                  <p className="text-4xl font-bold bg-gradient-to-r from-blue-600 dark:from-blue-400 to-cyan-600 dark:to-cyan-400 bg-clip-text text-transparent mb-2 group-hover:scale-110 transition-transform">
                     {stat.value}
                   </p>
                   <p className="text-gray-600 dark:text-gray-400">

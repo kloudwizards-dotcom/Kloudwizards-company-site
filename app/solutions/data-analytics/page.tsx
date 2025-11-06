@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Image from "next/image";
 import {
   ArrowRight,
   Brain,
@@ -528,25 +529,16 @@ export default function AIDataPage() {
             <p className="text-gray-600 dark:text-gray-400 text-center mb-6">
               Run detections on-site for ultra-low latency and sync events securely with the cloud for long-term analytics and model improvements.
             </p>
-            <pre className="bg-gray-100 dark:bg-gray-800 rounded text-xs py-4 px-4 mb-4 border border-gray-200 dark:border-gray-700 font-mono overflow-x-auto">
-              {`┌─────────────── Plant / Site ───────────────┐            ┌────────────── Cloud ──────────────┐
-│ Cameras → Edge Gateway (Jetson/OpenVINO)   │            │ Event Store / Data Lake            │
-│  • YOLOv11 / Pose models (TensorRT)        │   Secure   │  • Dashboards & Gen Reports        │
-│  • Privacy filters (blur, masks)           │─ sync ───▶ │  • Predictive Analytics            │
-│  • Local alerts & webhooks                 │            │  • Model Registry & Retraining     │
-└────────────────────────────────────────────┘            └────────────────────────────────────┘`}
-            </pre>
-            <div className="flex flex-wrap justify-center gap-4 text-sm text-gray-600 dark:text-gray-400">
-              {["Offline-first", "Encrypted Sync", "API Hooks", "MLOps-ready"].map((tag, idx) => (
-                <span
-                  key={idx}
-                  className={`bg-white dark:bg-gray-800 px-4 py-2 rounded-full border border-gray-200 dark:border-gray-700 animate-fade-in-up card-delay-${idx + 1
-                    }`}
-                >
-                  {tag}
-                </span>
-              ))}
+            <div className="flex justify-center">
+              <Image
+                src="/case-study-iot1.png"
+                alt="Edge-Cloud Hybrid Architecture Diagram"
+                width={600}
+                height={300}
+                className="rounded-lg border-2 border-gray-200 dark:border-gray-700 shadow-lg"
+              />
             </div>
+
           </div>
         </div>
       </section>
